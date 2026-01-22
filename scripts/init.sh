@@ -90,6 +90,9 @@ bench new-site dev.localhost \
 bench --site dev.localhost set-config developer_mode 1
 bench --site dev.localhost clear-cache
 bench use dev.localhost
+
+# Start bench
+
 bench start
 
 echo "✅ Frappe 16 setup complete!"
